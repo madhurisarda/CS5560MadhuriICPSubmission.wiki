@@ -17,8 +17,8 @@ Hypernym (a more general concept)
 Meronym (denotes a part of something)
 Holonym (denotes a membership to something)
 Entailment (denotes how verbs are involved)
-# WordNet code:
+## WordNet code:
 ![](https://github.com/madhurisarda/CS5560MadhuriICPSubmission/blob/master/icp3/wordNet_1.PNG)
 ![](https://github.com/madhurisarda/CS5560MadhuriICPSubmission/blob/master/icp3/wordNet_2.PNG)
-# Output:
+## Output:
 ![](https://github.com/madhurisarda/CS5560MadhuriICPSubmission/blob/master/icp3/wordnet_output.PNG)
