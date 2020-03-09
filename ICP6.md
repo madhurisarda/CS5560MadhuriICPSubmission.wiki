@@ -1,11 +1,12 @@
 ### Name: Madhuri Sarda
-### CLass ID: 12
+### Class ID: 12
 ### Student ID: 16291679
 ## Task:
 1)Find an open source text data and run the source code on this new data with different number of topics and words and show your pyLDAvis visualization.
 2)Write down the differences/similaritiesyou observed while running the model on different number of topics and words.
 ## Data Used:
-Collected tweets from the twitter developer account and use those tweets stored in csv file (result.csv)
+Collected tweets from the twitter developer account and use those tweets stored in csv file 
+![](https://github.com/madhurisarda/CS5560MadhuriICPSubmission/blob/master/icp6/result.csv)
 
 ## Source code:
 ![](https://github.com/madhurisarda/CS5560MadhuriICPSubmission/blob/master/icp6/source_1.PNG)
