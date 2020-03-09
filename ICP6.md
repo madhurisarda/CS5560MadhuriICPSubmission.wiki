@@ -13,6 +13,9 @@ Collected tweets from the twitter developer account and use those tweets stored 
 ![](https://github.com/madhurisarda/CS5560MadhuriICPSubmission/blob/master/icp6/source_2.PNG)
 ![](https://github.com/madhurisarda/CS5560MadhuriICPSubmission/blob/master/icp6/source_3.PNG)
 
+## Data:
+![](https://github.com/madhurisarda/CS5560MadhuriICPSubmission/blob/master/icp6/data.PNG)
+
 ## Output:
 ![](https://github.com/madhurisarda/CS5560MadhuriICPSubmission/blob/master/icp6/output_1.PNG)
 ![](https://github.com/madhurisarda/CS5560MadhuriICPSubmission/blob/master/icp6/output_2.PNG)
