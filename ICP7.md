@@ -10,3 +10,6 @@
 
 ## Source code:
 [owl file](https://github.com/madhurisarda/CS5560MadhuriICPSubmission/blob/master/icp7/school.owl)
+
+## Ontology graph:
+![](https://github.com/madhurisarda/CS5560MadhuriICPSubmission/blob/master/icp7/ontologyGraph.PNG)
