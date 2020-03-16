@@ -3,9 +3,9 @@
 ### Student ID: 16291679
 ## Task:
 1. Create your own ontology using Protégé tool and:
- * Report the entities
- * Report the predicates
- * Report the triplets
+   * Report the entities
+   * Report the predicates
+   * Report the triplets
 2. Display your ontology using VOWL (http://www.visualdataweb.de/webvowl/)
 
 ## Source code:
