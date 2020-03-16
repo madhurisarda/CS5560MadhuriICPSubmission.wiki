@@ -13,3 +13,6 @@
 
 ## Ontology graph:
 ![](https://github.com/madhurisarda/CS5560MadhuriICPSubmission/blob/master/icp7/ontologyGraph.PNG)
+
+## References:
+The ppt given in class and some google search
