@@ -12,3 +12,4 @@
 ![](https://github.com/madhurisarda/CS5560MadhuriICPSubmission/blob/master/icp8/triplets_output_1.PNG)
 ![](https://github.com/madhurisarda/CS5560MadhuriICPSubmission/blob/master/icp8/triplets_output_2.PNG)
 ![](https://github.com/madhurisarda/CS5560MadhuriICPSubmission/blob/master/icp8/triplets_output_3.PNG)
+![](https://github.com/madhurisarda/CS5560MadhuriICPSubmission/blob/master/icp8/triplets_ontology.png)
