@@ -21,6 +21,9 @@ Input:
 * ![](https://github.com/madhurisarda/CS5560MadhuriICPSubmission/blob/master/icp10/threshold_75_output.PNG)
 * ![](https://github.com/madhurisarda/CS5560MadhuriICPSubmission/blob/master/icp10/threshold_65_output.PNG)
 
+When the train and test data is split in the ratio 80:20, the model performs with an accuracy of '0.735'. It reduces to be 0.728 when the ratio is revised as 75:25. However, when the ratio of data split is further reduced to 65:35, the performance of the model begins to improve with an accuracy of 0.745.
+
+The results shows that the model gives the most optimum results when the split ratio does closer to the ratio 60:40.
 ## Validation Review Updates:
 * Input:
 ![](https://github.com/madhurisarda/CS5560MadhuriICPSubmission/blob/master/icp10/validationReview_input.PNG)
