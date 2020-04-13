@@ -11,9 +11,10 @@
 ## Findings:
 * Threshold Values:
 The 'threshold_factor' is used to define the ratio in which the data set is to be split for training and test purposes. The default threshold factor we have taken is '0.8' which means 80% data is used for training and 20% is used for test purposes.
-![](https://github.com/madhurisarda/CS5560MadhuriICPSubmission/blob/master/icp10/threshold_80_code.PNG)
-![](https://github.com/madhurisarda/CS5560MadhuriICPSubmission/blob/master/icp10/threshold_75_code.PNG)
-![](https://github.com/madhurisarda/CS5560MadhuriICPSubmission/blob/master/icp10/threshold_65_code.PNG)
+Input:
+* ![](https://github.com/madhurisarda/CS5560MadhuriICPSubmission/blob/master/icp10/threshold_80_code.PNG)
+* ![](https://github.com/madhurisarda/CS5560MadhuriICPSubmission/blob/master/icp10/threshold_75_code.PNG)
+* ![](https://github.com/madhurisarda/CS5560MadhuriICPSubmission/blob/master/icp10/threshold_65_code.PNG)
 
 * Outputs:
 ![](https://github.com/madhurisarda/CS5560MadhuriICPSubmission/blob/master/icp10/threshold_80_output.PNG)
