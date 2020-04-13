@@ -17,9 +17,9 @@ Input:
 * ![](https://github.com/madhurisarda/CS5560MadhuriICPSubmission/blob/master/icp10/threshold_65_code.PNG)
 
 * Outputs:
-![](https://github.com/madhurisarda/CS5560MadhuriICPSubmission/blob/master/icp10/threshold_80_output.PNG)
-![](https://github.com/madhurisarda/CS5560MadhuriICPSubmission/blob/master/icp10/threshold_75_output.PNG)
-![](https://github.com/madhurisarda/CS5560MadhuriICPSubmission/blob/master/icp10/threshold_65_output.PNG)
+* ![](https://github.com/madhurisarda/CS5560MadhuriICPSubmission/blob/master/icp10/threshold_80_output.PNG)
+* ![](https://github.com/madhurisarda/CS5560MadhuriICPSubmission/blob/master/icp10/threshold_75_output.PNG)
+* ![](https://github.com/madhurisarda/CS5560MadhuriICPSubmission/blob/master/icp10/threshold_65_output.PNG)
 
 ## Validation Review Updates:
 * Input:
