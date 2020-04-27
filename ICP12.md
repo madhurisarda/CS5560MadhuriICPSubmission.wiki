@@ -24,6 +24,10 @@ b)ICP Tasks:
 ![](https://github.com/madhurisarda/CS5560MadhuriICPSubmission/blob/master/icp12/5.PNG)
 ![](https://github.com/madhurisarda/CS5560MadhuriICPSubmission/blob/master/icp12/6.PNG)
 ![](https://github.com/madhurisarda/CS5560MadhuriICPSubmission/blob/master/icp12/6_output.PNG)
+## ICP Task 2:
+* Before Up/Down Sampling
 ![](https://github.com/madhurisarda/CS5560MadhuriICPSubmission/blob/master/icp12/7.PNG)
+* Up Sampling
 ![](https://github.com/madhurisarda/CS5560MadhuriICPSubmission/blob/master/icp12/8.PNG)
+* Down Sampling
 ![](https://github.com/madhurisarda/CS5560MadhuriICPSubmission/blob/master/icp12/9.PNG)
