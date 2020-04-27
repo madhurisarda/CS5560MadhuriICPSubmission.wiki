@@ -31,3 +31,9 @@ b)ICP Tasks:
 ![](https://github.com/madhurisarda/CS5560MadhuriICPSubmission/blob/master/icp12/8.PNG)
 * Down Sampling
 ![](https://github.com/madhurisarda/CS5560MadhuriICPSubmission/blob/master/icp12/9.PNG)
+* After under sampling: The class ratio is 25% for spam and 75% for ham i.e., 747 for spam and 1494 for ham
+![](https://github.com/madhurisarda/CS5560MadhuriICPSubmission/blob/master/icp12/10.PNG)
+* After over sampling: the class ratio is 50% each for ham and spam i.e., 4825 for ham and 4825 for spam
+![](https://github.com/madhurisarda/CS5560MadhuriICPSubmission/blob/master/icp12/11.PNG)
+![](https://github.com/madhurisarda/CS5560MadhuriICPSubmission/blob/master/icp12/12.PNG)
+![](https://github.com/madhurisarda/CS5560MadhuriICPSubmission/blob/master/icp12/13.PNG)
