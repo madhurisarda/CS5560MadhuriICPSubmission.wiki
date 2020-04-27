@@ -18,7 +18,9 @@ b)ICP Tasks:
 ![](https://github.com/madhurisarda/CS5560MadhuriICPSubmission/blob/master/icp12/2.PNG)
 * After applying undersampling, i.e. duplicating the data in the minority class, the change looks like this:
 ![](https://github.com/madhurisarda/CS5560MadhuriICPSubmission/blob/master/icp12/3.PNG)
+* Before oversampling:
 ![](https://github.com/madhurisarda/CS5560MadhuriICPSubmission/blob/master/icp12/4.PNG)
+* Oversampling of the data, i.e. removing random data in the majority class, makes it look like:
 ![](https://github.com/madhurisarda/CS5560MadhuriICPSubmission/blob/master/icp12/5.PNG)
 ![](https://github.com/madhurisarda/CS5560MadhuriICPSubmission/blob/master/icp12/6.PNG)
 ![](https://github.com/madhurisarda/CS5560MadhuriICPSubmission/blob/master/icp12/6_output.PNG)
